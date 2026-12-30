@@ -513,3 +513,39 @@ section { padding: 70px 0; }
 /* ---------- Price list ---------- */
 .price-table { max-width: 760px; margin: 0 auto; }
 .price-table td:last-child { white-space: nowrap; vertical-align: top; }
+
+/* ---------- Services menu ---------- */
+.has-menu { position: relative; }
+.has-menu > a::after { content: " \25BE"; font-size: 0.8em; }
+.sub-menu { list-style: none; margin: 0; padding: 10px 0; }
+@media (min-width: 861px) {
+  .sub-menu {
+    position: absolute;
+    top: 100%;
+    left: -20px;
+    min-width: 220px;
+    background: var(--color-white);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.15s ease, visibility 0.15s;
+  }
+  .has-menu:hover .sub-menu, .has-menu:focus-within .sub-menu { visibility: visible; opacity: 1; }
+  .sub-menu a { display: block; padding: 8px 20px; }
+}
+.nav-links .sub-menu a:hover { color: var(--color-magenta); }
+
+/* ---------- Home service cards ---------- */
+.grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+.card-link { display: block; color: var(--color-ink); }
+.card-link:hover { color: var(--color-ink); }
+.card-more { color: var(--color-magenta); font-weight: 500; }
+@media (max-width: 860px) {
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .has-menu > a::after { content: none; }
+  .sub-menu { padding: 0 0 6px 18px; }
+  .site-header.nav-open .nav-links { max-height: calc(100vh - 72px); overflow-y: auto; }
+  .site-header.nav-open .sub-menu a { padding: 7px 0; font-size: 0.98rem; }
+}
+@media (max-width: 560px) { .grid-4 { grid-template-columns: 1fr; } }
