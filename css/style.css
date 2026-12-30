@@ -513,7 +513,3 @@ section { padding: 70px 0; }
 /* ---------- Price list ---------- */
 .price-table { max-width: 760px; margin: 0 auto; }
 .price-table td:last-child { white-space: nowrap; vertical-align: top; }
-
-/* ---------- Draft markers: remove before publishing ---------- */
-.confirm { background: #ffe58a; color: #3d2f00; padding: 1px 7px; border-radius: 6px; font-weight: 500; }
-.draft-bar { background: #ffe58a; color: #3d2f00; text-align: center; padding: 10px 20px; font-weight: 500; }
