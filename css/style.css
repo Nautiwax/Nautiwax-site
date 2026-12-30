@@ -418,6 +418,14 @@ section { padding: 70px 0; }
 .text-center { text-align: center; }
 .mt-30 { margin-top: 30px; }
 
+/* ---------- Holiday notice ---------- */
+.notice-bar {
+  background: var(--color-ink);
+  color: var(--color-white);
+  text-align: center;
+  padding: 14px 0;
+}
+
 /* ---------- Scroll reveal ---------- */
 .reveal {
   opacity: 0;

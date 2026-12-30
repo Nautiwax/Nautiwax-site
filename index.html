@@ -70,6 +70,19 @@
   </div>
 </header>
 
+<!-- Holiday notice: hides itself once the data-hide-after time passes -->
+<div class="notice-bar" id="holiday-notice" data-hide-after="2027-01-04T00:00:00-05:00">
+  <div class="container">
+    <strong>Happy New Year!</strong> The studio is closed Friday, January 1. We're back Monday, January 4 at 9:30am.
+  </div>
+</div>
+<script>
+  (function () {
+    var n = document.getElementById('holiday-notice');
+    if (Date.now() >= Date.parse(n.getAttribute('data-hide-after'))) n.remove();
+  })();
+</script>
+
 <section class="hero">
   <div class="container">
     <h1>A Welcoming Brazilian Wax Studio in Yorktown, VA</h1>
